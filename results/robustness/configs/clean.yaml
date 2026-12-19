@@ -1,0 +1,10 @@
+path: D:/Vehicle_Detection_Data/ua_detrac_grouped
+train: D:/Vehicle_Detection_Data/ua_detrac_grouped/train/images
+val: D:/Vehicle_Detection_Data/ua_detrac_grouped/valid/images
+test: D:/Vehicle_Detection_Data/ua_detrac_grouped/test/images
+nc: 4
+names:
+- bus
+- car
+- truck
+- van

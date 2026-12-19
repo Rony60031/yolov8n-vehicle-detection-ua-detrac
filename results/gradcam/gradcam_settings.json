@@ -1,0 +1,41 @@
+{
+    "model": "D:\\Vehicle_Detection_Data\\training_runs\\experiment2_yolov8n_lr0005\\weights\\best.pt",
+    "dataset": "D:\\Vehicle_Detection_Data\\ua_detrac_grouped",
+    "device": "cuda:0",
+    "image_size": 640,
+    "samples_per_class": 3,
+    "total_samples": 12,
+    "classes": [
+        "bus",
+        "car",
+        "truck",
+        "van"
+    ],
+    "target_layers": [
+        15,
+        18,
+        21
+    ],
+    "scales": [
+        {
+            "name": "P3",
+            "layer": 15,
+            "prediction_start": 0,
+            "prediction_end": 6399
+        },
+        {
+            "name": "P4",
+            "layer": 18,
+            "prediction_start": 6400,
+            "prediction_end": 7999
+        },
+        {
+            "name": "P5",
+            "layer": 21,
+            "prediction_start": 8000,
+            "prediction_end": 8399
+        }
+    ],
+    "random_seed": 42,
+    "attention_metric_note": "Spatial overlap between class-specific Grad-CAM activation and corresponding ground-truth boxes. This is a descriptive diagnostic, not proof of causal feature dependence."
+}

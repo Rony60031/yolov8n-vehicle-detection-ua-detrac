@@ -1,0 +1,9 @@
+{
+  "seed": 2980,
+  "search_attempts": 3000,
+  "source_images": 23319,
+  "retained_images": 17574,
+  "excluded_images": 5745,
+  "evaluation_policy": "Original validation and test images only",
+  "source_license": "CC BY 4.0"
+}

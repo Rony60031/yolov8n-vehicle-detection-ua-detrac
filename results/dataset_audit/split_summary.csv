@@ -1,0 +1,4 @@
+﻿split,videos,images,labels,unique_source_frames,bus,car,truck,van,total_objects
+train,70,16740,16740,6964,2358,125604,11957,13194,153113
+valid,15,425,425,425,67,3281,262,334,3944
+test,15,409,409,409,59,3085,260,276,3680

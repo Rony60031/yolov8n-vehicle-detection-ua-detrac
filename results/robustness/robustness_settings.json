@@ -1,0 +1,23 @@
+{
+    "model": "D:\\Vehicle_Detection_Data\\training_runs\\experiment2_yolov8n_lr0005\\weights\\best.pt",
+    "dataset": "D:\\Vehicle_Detection_Data\\ua_detrac_grouped",
+    "test_images": 409,
+    "classes": [
+        "bus",
+        "car",
+        "truck",
+        "van"
+    ],
+    "image_size": 640,
+    "batch_size": 2,
+    "device": 0,
+    "workers": 0,
+    "confidence": 0.001,
+    "iou_threshold": 0.7,
+    "max_detections": 300,
+    "seed": 42,
+    "gaussian_noise_sigma": 25,
+    "fog_strength": 0.25,
+    "brightness_factor": 0.5,
+    "retraining": false
+}
